@@ -4,6 +4,10 @@ Application engineer in Belgrade, Serbia. I build internal tools, backend servic
 
 **Working with:** Python, FastAPI, SQL, Java, JavaScript
 
+### Apliko
+
+[Apliko](https://github.com/jankovicm0/apliko-app): Open-source app that finds jobs matching your CV and fills in the application forms. Python, FastAPI, Next.js, React Native.
+
 ### University projects
 
 Coursework I built as a student, published in 2024 and 2025.
